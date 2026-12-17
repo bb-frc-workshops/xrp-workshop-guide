@@ -1,0 +1,58 @@
+site_name: XRP Workshop Guide
+site_description: Build an XRP robot, install the WPILib firmware, and check that everything works.
+site_url: https://bb-frc-workshops.github.io/xrp-workshop-guide/
+repo_url: https://github.com/bb-frc-workshops/xrp-workshop-guide
+edit_uri: edit/main/docs/
+
+nav:
+  - Start here: index.md
+  - 1. Identify your board: boards.md
+  - 2. Build the robot: assembly.md
+  - 3. Optional sensors: sensors.md
+  - 4. Install the WPILib firmware: firmware.md
+  - 5. Run the system check: system-check.md
+  - 6. Run the XRP Reference example: reference-example.md
+  - 7. Save your code with GitHub: github.md
+  - Troubleshooting: troubleshooting.md
+  - For facilitators: facilitators.md
+  - Sources & credits: credits.md
+
+theme:
+  name: material
+  features:
+    - navigation.footer
+    - navigation.instant
+    - navigation.top
+    - content.action.edit
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.keys
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
