@@ -43,6 +43,14 @@ This page only covers getting robots built, flashed and connected.
 - **Lift the wheels** before running the system check's motor tests, or robots drive off
   tables.
 
+## Teaching the code
+
+[Inside the reference code](reference-code/index.md) walks through the XRP Reference
+example file by file. Each page has hidden-answer questions and a **For facilitators**
+box, and [Exercises](reference-code/exercises.md) has graded tasks with solutions.
+Use it as a self-paced track for fast groups, or as the script for a led code-reading
+session.
+
 ## Setting up a template repository
 
 A template repo gives every participant the same starting project, which they copy with one
@@ -87,5 +95,10 @@ Things to recheck at each new firmware or WPILib release:
 - The firmware version and file names on [Install the WPILib firmware](firmware.md).
 - The sim GUI steps on [Run the XRP Reference example](reference-example.md). They were written
   against the firmware v3.0.0 README before WPILib 2027 was released.
+- The code excerpts in [Inside the reference code](reference-code/index.md). They follow
+  the Java example from WPILib 2027.0.0-alpha-8. Newer builds merge `RobotContainer.java`
+  into `Robot.java` and rename some methods and classes (see the table on that page).
+  Recheck the exercise solutions against the new code, and check where `Telemetry.log`
+  values appear in the simulator.
 - Whether the arm resting position in [Fit the servo arm](system-check.md#fit-the-servo-arm)
   matches the `setAngle(0)` position in the example code.

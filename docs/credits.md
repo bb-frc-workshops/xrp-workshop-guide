@@ -10,6 +10,7 @@ This guide brings together information from these sources. Each one goes into mo
 | [SparkFun XRP Controller hardware docs](https://docs.sparkfun.com/SparkFun_XRP_Controller/introduction/) | Board identification and photos |
 | [SparkFun XRP Kit](https://www.sparkfun.com/experiential-robotics-platform-xrp-kit.html) | Kit contents |
 | [XRP System Check](https://github.com/bb-frc-workshops/xrp-system-test) | Bluetooth system check |
+| [WPILib XRP Reference example](https://github.com/wpilibsuite/allwpilib/tree/main/wpilibjExamples/src/main/java/org/wpilib/examples/xrpreference) | Code excerpts in [Inside the reference code](reference-code/index.md). © FIRST and other WPILib contributors, under the WPILib BSD license. |
 
 ## Images
 

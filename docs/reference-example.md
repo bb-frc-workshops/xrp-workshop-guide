@@ -108,7 +108,7 @@ hardware) and **commands** (actions that use those subsystems).
 
 | File | What it's for |
 |---|---|
-| `Robot.java` | The robot's modes: Disabled, Autonomous, Teleoperated and Test. Each has an `init` method that runs once and a `periodic` method that runs every 20 ms. You rarely need to change it. |
+| `Robot.java` | The robot's modes: Disabled, Autonomous, Teleoperated and Utility. Each has an `init` method that runs once and a `periodic` method that runs every 20 ms. You rarely need to change it. |
 | `RobotContainer.java` | Creates the subsystems, binds buttons to commands, sets default commands and builds the autonomous chooser. **Start here.** |
 | `subsystems/` | One class per piece of hardware: `Drivetrain.java` and `Arm.java`. If you add a mechanism, give it a new subsystem here, such as `Lifter.java`. |
 | `commands/` | Actions such as `ArcadeDrive`, `DriveDistance` and `TurnDegrees`, plus groups like `AutonomousDistance` that run several commands in sequence. |
@@ -117,10 +117,13 @@ A subsystem can only run **one command at a time**. When a new command needs the
 drivetrain, the old one stops. When nothing else needs the drivetrain, its **default
 command** (arcade drive) takes over again.
 
+For a file-by-file walkthrough with exercises, see
+[Inside the reference code](reference-code/index.md).
+
 ## Where to go next
 
-- Look through `subsystems/Drivetrain.java` and `subsystems/Arm.java` to see how the robot
-  hardware is set up in code.
+- Work through [Inside the reference code](reference-code/index.md), a line-by-line tour of
+  the example with [exercises](reference-code/exercises.md) to try.
 - Read WPILib's [Programming the XRP](https://docs.wpilib.org/en/latest/docs/xrp-robot/programming-xrp.html)
   and [XRP hardware support](https://docs.wpilib.org/en/latest/docs/xrp-robot/hardware-support.html)
   pages.

@@ -13,6 +13,14 @@ nav:
   - 5. Run the system check: system-check.md
   - 6. Run the XRP Reference example: reference-example.md
   - 7. Save your code with GitHub: github.md
+  - Inside the reference code:
+      - reference-code/index.md
+      - Robot.java: reference-code/robot.md
+      - RobotContainer.java: reference-code/robot-container.md
+      - Subsystems: reference-code/subsystems.md
+      - Commands: reference-code/commands.md
+      - Autonomous routines: reference-code/autonomous.md
+      - Exercises: reference-code/exercises.md
   - Troubleshooting: troubleshooting.md
   - For facilitators: facilitators.md
   - Sources & credits: credits.md
@@ -24,6 +32,9 @@ theme:
     - navigation.instant
     - navigation.top
     - content.action.edit
+    - content.code.annotate
+    - content.code.copy
+    - navigation.indexes
     - search.highlight
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -48,7 +59,14 @@ markdown_extensions:
       permalink: true
   - pymdownx.details
   - pymdownx.keys
-  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tasklist:
       custom_checkbox: true
   - pymdownx.tabbed:
