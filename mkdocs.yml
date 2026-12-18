@@ -20,6 +20,7 @@ nav:
       - Subsystems: reference-code/subsystems.md
       - Commands: reference-code/commands.md
       - Autonomous routines: reference-code/autonomous.md
+      - Build your own autonomous: reference-code/build-an-autonomous.md
       - Exercises: reference-code/exercises.md
   - Troubleshooting: troubleshooting.md
   - For facilitators: facilitators.md

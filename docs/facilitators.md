@@ -48,6 +48,8 @@ This page only covers getting robots built, flashed and connected.
 [Inside the reference code](reference-code/index.md) walks through the XRP Reference
 example file by file. Each page has hidden-answer questions and a **For facilitators**
 box, and [Exercises](reference-code/exercises.md) has graded tasks with solutions.
+[Build your own autonomous](reference-code/build-an-autonomous.md) is a step-by-step
+plan → code → test → tune activity. It works well as a timed challenge on a taped course.
 Use it as a self-paced track for fast groups, or as the script for a led code-reading
 session.
 
