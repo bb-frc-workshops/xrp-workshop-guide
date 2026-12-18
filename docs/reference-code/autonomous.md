@@ -99,6 +99,7 @@ CommandScheduler.getInstance().schedule(autonomousCommand);
 
 To add your own routine: write a new command group, add **one** `chooser.add(...)` line in
 `RobotContainer`, and it shows up in the drop-down. You don't need to change `Robot.java`.
+[Build your own autonomous](build-an-autonomous.md) walks through this step by step.
 
 ## Check your understanding
 

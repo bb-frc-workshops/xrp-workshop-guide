@@ -83,6 +83,7 @@ Read the files in this order:
 | [Subsystems](subsystems.md) | `Drivetrain.java`, `Arm.java` | Motors, encoders, the gyro, the servo, and the encoder maths |
 | [Commands](commands.md) | `ArcadeDrive`, `DriveDistance`, `TurnDegrees`, `DriveTime`, `TurnTime` | The command lifecycle and how each command decides it's finished |
 | [Autonomous routines](autonomous.md) | `AutonomousDistance`, `AutonomousTime` | Command groups, and why the two routines end up in different places |
+| [Build your own autonomous](build-an-autonomous.md) | A new routine of your own | Planning, writing, testing and tuning a routine step by step |
 | [Exercises](exercises.md) | All of them | Changes to make, from easy to challenging |
 
 ## Where the hardware shows up in code
